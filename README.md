@@ -64,6 +64,10 @@ Puzzle, logic, and strategy games — school-safe.
 **[https://mathplayground.com](https://mathplayground.com)**
 Educational and logic browser games for all ages.
 
+### Minecraft Krillion
+**[https://minecraftkrillion.net/](https://minecraftkrillion.net/)**
+Play a free daily Minecraft trivia quiz where less common valid answers dig deeper toward bedrock.
+
 ---
 
 ## Unblocked Game Hubs
