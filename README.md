@@ -64,6 +64,10 @@ Puzzle, logic, and strategy games — school-safe.
 **[https://mathplayground.com](https://mathplayground.com)**
 Educational and logic browser games for all ages.
 
+### CheckersClub
+**[https://checkersclub.com/](https://checkersclub.com/)**
+Free browser checkers with online games, computer opponents, puzzles, and American, Spanish, Brazilian, and international 10x10 draughts variants.
+
 ---
 
 ## Unblocked Game Hubs
