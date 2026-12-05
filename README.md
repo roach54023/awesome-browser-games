@@ -66,6 +66,10 @@ Educational and logic browser games for all ages.
 
 ---
 
+### Dehemoon
+**[https://dehemoon.org](https://dehemoon.org)**
+Free-to-play, ad-free 2.5D medieval real-time strategy MMO (inspired by Travian & Age of Empires) with 10,000+ players, 70+ land/naval/air units, alliances, and 20 languages — plays instantly in browser with no download.
+
 ## Unblocked Game Hubs
 
 Sites that work even on restricted school/work networks:
