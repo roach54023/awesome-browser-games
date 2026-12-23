@@ -64,6 +64,11 @@ Puzzle, logic, and strategy games — school-safe.
 **[https://mathplayground.com](https://mathplayground.com)**
 Educational and logic browser games for all ages.
 
+### WordJump
+**[https://wordjump.fun](https://wordjump.fun)**
+
+Free daily word ladder game — change one letter at a time to climb from the start word to the target word. New daily puzzles, unlimited practice, a solver, and printable worksheets.
+
 ---
 
 ## Unblocked Game Hubs
