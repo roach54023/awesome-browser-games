@@ -52,6 +52,10 @@ Retro, arcade, and fan-made browser games.
 **[https://armorgames.com](https://armorgames.com)**
 Classic online games with many beloved titles.
 
+### SnakeRank
+**[https://snakerank.app/](https://snakerank.app/)**
+A browser Snake game where each run adds to the leaderboard of an app the player picks.
+
 ---
 
 ## Puzzle & Strategy
