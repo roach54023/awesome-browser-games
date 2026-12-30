@@ -64,6 +64,10 @@ Puzzle, logic, and strategy games — school-safe.
 **[https://mathplayground.com](https://mathplayground.com)**
 Educational and logic browser games for all ages.
 
+### Games Like Krillion
+**[https://gameslikekrillion.me](https://gameslikekrillion.me)**
+Free hub of 30 daily trivia and word-puzzle games where rarer valid answers score higher.
+
 ---
 
 ## Unblocked Game Hubs
